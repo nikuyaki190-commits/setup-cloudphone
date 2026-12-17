@@ -5,6 +5,7 @@ LINKS=(
 "https://files.zetsu.lol/f/137a6350-3255-4882-8127-6ba19329010e"
 "https://files.zetsu.lol/f/a293aa85-1b6b-4054-8498-2f92cb816688"
 "https://files.zetsu.lol/f/e6d92c49-cd0d-479d-b091-11f23b067f09"
+"https://vi.softonic.com/download/1111-w-warp/android/post-download/v/6.32?dt=internalDownload"
 )
 
 if ! su -c id 2>/dev/null | grep -q "uid=0"; then
